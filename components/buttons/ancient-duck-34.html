@@ -1,0 +1,27 @@
+<div class="map-btn-wrapper">
+  <svg height="0" width="0">
+    <filter id="land">
+      <feTurbulence
+        result="turb"
+        numOctaves="7"
+        baseFrequency="0.006"
+        type="fractalNoise"
+      ></feTurbulence>
+      <feDisplacementMap
+        yChannelSelector="G"
+        xChannelSelector="R"
+
+<style>
+.map-btn-wrapper {
+  --btn-color: #f5101b;
+  --text-color: #fff;
+  --land-color: #ffdd9f;
+  --veg-color: #36ad5aa9;
+  --water-color: #b3e3ff;
+  --transition-dur: 0.3s;
+
+  position: relative;
+  display: flex;
+
+  font-size: 16px;
+</style>

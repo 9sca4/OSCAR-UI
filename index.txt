@@ -1,0 +1,27 @@
+Oscar — Open Source UI Components
+https://oscarui.pages.dev/
+
+A modern open-source UI component library. Browse, preview, and copy 3,800+ self-contained HTML/CSS components.
+
+Categories:
+- Buttons
+- Cards
+- Checkboxes
+- Forms
+- Inputs
+- Loaders
+- Notifications
+- Patterns
+- Radio buttons
+- Toggle switches
+- Tooltips
+
+Key URLs:
+- Home: https://oscarui.pages.dev/
+- Component index (JSON): https://oscarui.pages.dev/components.json
+- Sitemap: https://oscarui.pages.dev/sitemap.xml
+- Robots: https://oscarui.pages.dev/robots.txt
+- LLMs: https://oscarui.pages.dev/llms.txt
+- License: https://oscarui.pages.dev/LICENSE
+
+License: MIT

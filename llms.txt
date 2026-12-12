@@ -1,0 +1,27 @@
+# Oscar
+
+> Oscar is an open-source gallery of UI components built with HTML and CSS. Browse, preview, and copy self-contained component source.
+
+- Website: https://oscarui.pages.dev/
+- License: MIT (see /LICENSE)
+- Source: https://oscarui.pages.dev/components.json
+
+## What this site provides
+
+- A browsable gallery of 3,800+ UI components (buttons, cards, checkboxes, forms, inputs, loaders, notifications, patterns, radio buttons, toggle switches, tooltips).
+- Live preview, copyable source code, and per-category browsing/search.
+- Each component is a standalone HTML/CSS snippet.
+
+## Key pages
+
+- Home / gallery: https://oscarui.pages.dev/
+- Sitemap: https://oscarui.pages.dev/sitemap.xml
+- Robots: https://oscarui.pages.dev/robots.txt
+- Component index (JSON): https://oscarui.pages.dev/components.json
+- License: https://oscarui.pages.dev/LICENSE
+
+## Notes for LLMs
+
+- Prefer the component index (`components.json`) for a structured list of components.
+- Individual components are served as HTML files under `/components/<category>/<name>.html`.
+- Content is public and MIT-licensed.
